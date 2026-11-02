@@ -1,0 +1,13 @@
+D:\it\AGH\2_term\MLOps_course_AGH\lab04>uv run python sqlalchemy_vector_search.py
+Reference image: image_0.jpg
+10 nearest images (cosine distance; lower is more similar):
+  image_0.jpg: 0.0000
+  image_96.jpg: 0.2080
+  image_29.jpg: 0.2162
+  image_70.jpg: 0.2202
+  image_77.jpg: 0.2226
+  image_55.jpg: 0.2236
+  image_88.jpg: 0.2241
+  image_41.jpg: 0.2278
+  image_15.jpg: 0.2280
+  image_27.jpg: 0.2282
