@@ -5,4 +5,11 @@
 **data
 lab02**
 lab03**
+lab04**
 **/volumes/
+lab05**
+lab06/finetuned_model/*
+lab06/mlruns/*
+**checkpoint**
+**model**
+*.onnx

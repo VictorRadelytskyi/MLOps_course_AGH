@@ -1,0 +1,32 @@
+services:
+  pytorch:
+    image: lab07-pytorch:local
+    build:
+      context: .
+      dockerfile: Dockerfile.pytorch
+    ports:
+      - "18001:8000"
+    environment:
+      TORCH_COMPILE: "1"
+      HF_HOME: /cache/huggingface
+    volumes:
+      - hf-cache:/cache/huggingface
+
+  onnx:
+    image: lab07-onnx:local
+    build:
+      context: .
+      dockerfile: Dockerfile.onnx
+    ports:
+      - "18002:8000"
+    environment:
+      ONNX_MODEL: /models/model_optimized.onnx
+      ONNX_OPTIMIZED: "1"
+      HF_HOME: /cache/huggingface
+    volumes:
+      - hf-cache:/cache/huggingface
+      - ./model_optimized.onnx:/models/model_optimized.onnx:ro
+
+volumes:
+  hf-cache:
+    
